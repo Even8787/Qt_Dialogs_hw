@@ -1,0 +1,18 @@
+# Qt
+*.pro.user
+*.pro.user.*
+build/
+Debug/
+Release/
+
+# Generated files
+Makefile*
+*.o
+*.obj
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Executables
+*.exe
+*.app
